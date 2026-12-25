@@ -9,7 +9,7 @@ form.addEventListener("submit", function(event) {
 
     var feedback = document.getElementById("feedback").value;
 
-    fetch("http://localhost:3000/feedback", {
+    fetch("https://studentfeedback-api-1g2o.onrender.com/feedback", {
 
         method: "POST",
 
